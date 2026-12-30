@@ -20,8 +20,8 @@
 
 Проект состоит из 5 модулей:
 pc_expert_system/
-├── main.py # Точка входа в программу
-├── models.py # Базовые классы (Rule, WorkingMemory)
-├── knowledge_base.py # База знаний (20+ продукционных правил)
-├── inference_engine.py # Механизм логического вывода
-└── user_interface.py # Интерфейс взаимодействия с пользователем
+main.py # Точка входа в программу
+models.py # Базовые классы (Rule, WorkingMemory)
+knowledge_base.py # База знаний (20+ продукционных правил)
+inference_engine.py # Механизм логического вывода
+user_interface.py # Интерфейс взаимодействия с пользователем
